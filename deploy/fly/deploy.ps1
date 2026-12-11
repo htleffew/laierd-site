@@ -9,10 +9,13 @@ if (-not (Get-Command flyctl -ErrorAction SilentlyContinue)) {
     }
 }
 
+$env:DOCKER_BUILDKIT = "0"
+
 flyctl deploy `
     --config deploy/fly/fly.toml `
     --dockerfile deploy/fly/Dockerfile `
     --app laierd-site `
+    --depot=false `
     --ha=false `
     --remote-only `
     --yes

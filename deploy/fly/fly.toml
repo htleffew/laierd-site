@@ -2,7 +2,7 @@ app = "laierd-site"
 primary_region = "iad"
 
 [build]
-  dockerfile = "deploy/fly/Dockerfile"
+  dockerfile = "Dockerfile"
 
 [http_service]
   internal_port = 8080
